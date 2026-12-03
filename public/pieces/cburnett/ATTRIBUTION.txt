@@ -1,0 +1,5 @@
+Chess piece artwork: Cburnett
+Artist: Colin M. L. Burnett
+Source: https://github.com/lichess-org/lila
+Original artwork: https://en.wikipedia.org/wiki/User:Cburnett/GFDL_images/Chess
+License: GPL-2.0-or-later
